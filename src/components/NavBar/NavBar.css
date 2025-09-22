@@ -1,0 +1,148 @@
+/* light mode */
+
+
+
+/* =======================
+   NAVIGATION BAR STYLES
+   ======================= */
+.nav-container {
+  width: 100%;
+  height: 50px;
+  border-bottom: 1px solid #4B5563;
+  border-top: 1px solid #4B5563;
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  box-sizing: border-box;
+  margin-top: 50px;
+  background-color: black;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-contents {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.nav-contents a {
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  position: relative;
+  transition: color 0.3s ease;
+  font-size: 1rem;
+}
+
+/* Hover underline effect */
+.nav-contents a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #60a5fa;
+  transition: width 0.3s ease;
+}
+
+.nav-contents a:hover {
+  color: #60a5fa;
+}
+
+.nav-contents a:hover::after {
+  width: 100%;
+}
+
+/* =======================
+   BURGER MENU STYLES
+   ======================= */
+.burger-button {
+  display: none;
+  background: none;
+  border: none;
+  color: #e5e7eb;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 20;
+}
+
+/* ----------------- Responsive for all devices ----------------- */
+
+/* Small tablets / phones (≤768px) */
+@media (max-width: 768px) {
+  .burger-button {
+    display: block;
+  }
+
+  .nav-contents {
+    position: absolute;
+    top: 50px;
+    left: 0;
+    right: 0;
+    background: black;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 1rem 0;
+    transform: translateY(-150%);
+    transition: transform 0.3s ease;
+  }
+
+  .nav-contents.open {
+    transform: translateY(0);
+  }
+
+  .nav-contents a {
+    width: auto;
+    padding: 0.75rem 0;
+    font-size: 1rem;
+    text-align: center;
+  }
+}
+
+/* Extra small phones (~480px) */
+@media (max-width: 480px) {
+  .nav-contents a {
+    font-size: 0.95rem;
+    padding: 0.7rem 0;
+  }
+
+  .burger-button {
+    font-size: 1.4rem;
+  }
+}
+
+/* Very small phones (~320px) */
+@media (max-width: 320px) {
+  .nav-contents a {
+    font-size: 0.85rem;
+    padding: 0.6rem 0;
+  }
+
+  .burger-button {
+    font-size: 1.3rem;
+  }
+}
+
+/* Large tablets / small desktops (769px–1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav-contents a {
+    font-size: 0.95rem;
+    padding: 0.45rem 0.9rem;
+  }
+}
+
+/* Large desktops (>1440px) */
+@media (min-width: 1440px) {
+  .nav-contents a {
+    font-size: 1.1rem;
+    padding: 0.6rem 1.2rem;
+  }
+}

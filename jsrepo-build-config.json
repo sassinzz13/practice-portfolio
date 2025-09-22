@@ -1,0 +1,21 @@
+{
+	"$schema": "https://unpkg.com/jsrepo@2.4.8/schemas/registry-config.json",
+	"name": "my-ui-components",
+	"version": "0.0.1",
+	"readme": "README.md",
+	"dirs": [
+		"./src",
+		"./src"
+	],
+	"includeBlocks": [],
+	"includeCategories": [],
+	"excludeBlocks": [],
+	"excludeCategories": [],
+	"doNotListBlocks": [],
+	"doNotListCategories": [],
+	"listBlocks": [],
+	"listCategories": [],
+	"excludeDeps": [],
+	"preview": false,
+	"includeDocs": false
+}

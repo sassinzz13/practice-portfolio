@@ -1,0 +1,40 @@
+.interactive-pet {
+  width: 32px; /* frame width */
+  height: 32px; /* frame height */
+  position: absolute;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  cursor: grab;
+  z-index: 1;
+ 
+}
+
+.interactive-pet:hover {
+  transform: scale(1.2) rotate(5deg);
+}
+
+.interactive-pet:active {
+  cursor: grabbing;
+  transform: scale(1.1);
+}
+
+.interactive-pet .clicked-heart {
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  color: yellow;
+  font-weight: bold;
+}
+
+.clicked-dialogue {
+  position: absolute;
+  top: -20px; /* above the pet */
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  pointer-events: none;
+  white-space: nowrap;
+}

@@ -1,0 +1,90 @@
+.contents-container {
+  width: 85%;
+  margin: 30px auto;
+  padding: 2rem;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+/* Shared layout for each project block */
+.works {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.works-left,
+.works-right {
+  flex: 1;
+}
+
+.project-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Flip order when using .reverse */
+.works.reverse {
+  flex-direction: row-reverse;
+}
+
+/* ========================
+   Responsive Styles
+   ======================== */
+@media (max-width: 768px) {
+  .works {
+    flex-direction: column;  /* Stack text and image vertically */
+    gap: 1.5rem;             /* Smaller gap on mobile */
+    margin-top: 1.5rem;
+  }
+
+  .works-left,
+  .works-right {
+    flex: none;
+    width: 100%;             /* Full width */
+  }
+
+  .works-left h2,
+  .works-right h2 {
+    font-size: 1.4rem;       /* Slightly smaller headings */
+    text-align: center;      /* Center text for mobile */
+  }
+
+  .works-left p,
+  .works-right p {
+    font-size: 0.95rem;      /* Smaller paragraph text */
+    text-align: center;      /* Center text for readability */
+    line-height: 1.5;
+  }
+
+  .project-image {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;          /* Center image */
+  }
+
+  .works.reverse {
+    flex-direction: column;  /* Ignore reverse on mobile */
+  }
+}
+
+/* Extra small devices (phones <480px) */
+@media (max-width: 480px) {
+  .contents-container {
+    padding: 1rem;
+  }
+
+  .works-left h2,
+  .works-right h2 {
+    font-size: 1.2rem;
+  }
+
+  .works-left p,
+  .works-right p {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,188 @@
+/* ----------------- Desktop styles (unchanged) ----------------- */
+.landing-container {
+  width: 90%; /* optional: center and shrink content */
+  margin: 30px auto; /* pushes container down and centers it */
+  padding: 2rem; /* inner padding */
+  color: #fff;
+  box-sizing: border-box; /* include padding in width */
+  position: relative;
+}
+
+.vertical-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #4b5563;
+  z-index: 10;
+}
+
+.vertical-line.left { left: 8%; }
+.vertical-line.right { left: 93%; }
+
+.round-image {
+  width: 320px;
+  height: 320px;
+  border-radius: 60%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  margin-left: 40px;
+}
+
+.metadata {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0px;
+  margin-left: 60px;
+}
+
+.metadata p {
+  margin-left: 45px;
+  padding: 1px;
+}
+
+.metadata h1 {
+  margin-top: 10px;
+  color: #ffffff;
+  -webkit-text-stroke: 1px rgb(189, 160, 160);
+}
+
+.featured {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 50%;
+  border-bottom: 1px solid #FFC107;
+  width: 20%;
+}
+
+.featured h1{
+  font-size: 30px;
+}
+
+.prism-background {
+  position: fixed;   /* so it doesn't push content down */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;       /* behind all content */
+  pointer-events: none; /* so it doesn't block clicks */
+}
+
+/* ----------------- Pets component desktop ----------------- */
+.pets-container {
+  position: absolute;
+  width: 400px; /* smaller width */
+  height: 300px; /* smaller height */
+  border: 2px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-left: 600px;
+}
+
+.pet-interior {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0; /* behind the cat */
+}
+
+.pet-interior img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fills container without distortion */
+}
+
+/* Floating interactive text above the pet */
+.interact-text {
+  position: absolute;
+  bottom: 250px; /* adjust based on pet position */
+  left: 100px; /* adjust for alignment */
+  background: rgba(255, 255, 255, 0.8);
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  pointer-events: none; /* doesn’t block clicking/dragging the cat */
+  transition: opacity 0.3s;
+  z-index: 2; /* above the cat */
+}
+
+/* ----------------- Media Queries: Mobile Only ----------------- */
+@media (max-width: 768px) {
+  /* Landing container becomes flex column to push pets to bottom */
+  .landing-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* full viewport height */
+    justify-content: space-between; /* top content + pets at bottom */
+    text-align: center;
+    width: 95%;
+    padding: 1rem;
+    margin: 0 auto;
+  }
+
+  /* Metadata adjusts */
+  .metadata {
+    margin-left: 0;
+    margin-top: 1rem;
+    align-items: center;
+  }
+
+  .metadata h1 {
+    font-size: 1.6rem;
+  }
+
+  .metadata p {
+    margin-left: 0;
+    font-size: 0.95rem;
+  }
+
+  /* Profile image shrinks and centers */
+  .round-image {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 1rem auto;
+  }
+
+  /* Hide decorative vertical lines */
+  .vertical-line {
+    display: none;
+  }
+
+  /* Featured section responsive */
+  .featured {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 1.5rem;
+    border-bottom: 1px solid #FFC107;
+    display: flex;
+    justify-content: center;
+  }
+
+  .featured h1 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  /* Pets component at bottom */
+  .pets-container {
+    position: relative; /* flow naturally */
+    width: 250px; /* smaller for mobile */
+    height: 200px;
+    margin: 0 auto 1rem auto; /* bottom spacing */
+  }
+
+  /* Floating text adjusts */
+  .interact-text {
+    bottom: 120px; /* adjusted relative to smaller pet */
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

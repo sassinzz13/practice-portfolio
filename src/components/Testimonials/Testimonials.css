@@ -1,0 +1,246 @@
+.reviews-container {
+  width: 90%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
+  justify-items: center;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  text-align: center;
+}
+
+.review-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 255, 0, 0.4);
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.review-image:hover {
+  transform: scale(1.05);
+}
+
+.review-name {
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ff7f50, #ffdd00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 5px;
+}
+
+.review-role {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.review-quote {
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 10px;
+}
+
+.review-rating {
+  font-size: 40px;
+  color: #d4af37;
+}
+
+.ascii-heading-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+  width: 100%;
+}
+
+/* =====================
+   Rate Me Section
+   ===================== */
+.rate-me-form {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.rate-me-form h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #ffdd00;
+}
+
+.radio-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.radio-buttons label {
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.radio-buttons input[type="radio"] {
+  cursor: pointer;
+}
+
+.rate-me-form button {
+  padding: 0.6rem 1.2rem;
+  background-color: #ff7f50;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.rate-me-form button:hover {
+  background-color: #ff9f70;
+}
+
+/* =====================
+   Responsive Styles
+   ===================== */
+@media (max-width: 1024px) {
+  .reviews-grid {
+    gap: 40px;
+  }
+
+  .review-image {
+    width: 180px;
+    height: 180px;
+  }
+
+  .review-name {
+    font-size: 1.1rem;
+  }
+
+  .review-rating {
+    font-size: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .reviews-container {
+    padding: 40px 15px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr; /* stack cards vertically */
+    gap: 30px;
+  }
+
+  .review-card {
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .review-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .review-name {
+    font-size: 1rem;
+  }
+
+  .review-role {
+    font-size: 0.9rem;
+  }
+
+  .review-quote {
+    font-size: 0.9rem;
+  }
+
+  .review-rating {
+    font-size: 30px;
+  }
+
+  .ascii-heading-wrapper {
+    margin-bottom: 30px;
+  }
+
+  .radio-buttons {
+    gap: 10px;
+  }
+
+  .radio-buttons label {
+    font-size: 1rem;
+  }
+
+  .rate-me-form h3 {
+    font-size: 1.3rem;
+  }
+
+  .rate-me-form button {
+    padding: 0.5rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .reviews-container {
+    padding: 30px 10px;
+  }
+
+  .review-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .review-name {
+    font-size: 0.95rem;
+  }
+
+  .review-role {
+    font-size: 0.85rem;
+  }
+
+  .review-quote {
+    font-size: 0.85rem;
+  }
+
+  .review-rating {
+    font-size: 25px;
+  }
+
+  .ascii-heading-wrapper {
+    margin-bottom: 20px;
+  }
+
+  .radio-buttons {
+    gap: 5px;
+  }
+
+  .radio-buttons label {
+    font-size: 0.9rem;
+  }
+
+  .rate-me-form h3 {
+    font-size: 1.1rem;
+  }
+
+  .rate-me-form button {
+    padding: 0.4rem 0.8rem;
+  }
+}
